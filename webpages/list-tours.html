@@ -5,62 +5,88 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Destinations</title>
-    <link rel="stylesheet" href="./css/style.css">
-    <link href="https://cdn.jsdelivr.net/npm/bootstrap@6.0.0-alpha.1/dist/css/bootstrap.min.css" rel="stylesheet"
-        integrity="sha384-B/GM4XqrwHnWXNOWMbloTmrYXZg10cakYGmpfsR/bbzQ6JAJI4ihuyADKLnBgrCe" crossorigin="anonymous">
-    <script type="module" src="https://cdn.jsdelivr.net/npm/bootstrap@6.0.0-alpha.1/dist/js/bootstrap.bundle.min.js"
-        integrity="sha384-1a/pXj49ZQ1aHEmrJ+gMw1otqoVsYwlEnlD8mIfY2TV03r20Y0CN7uqx1tQogjPL"
-        crossorigin="anonymous"></script>
+    <link rel="stylesheet" href="../css/style.css">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@6.0.0-alpha.2/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-MKn5NWVBEuQXJE7TSKSgPUmMiSCmVTfCsR+VSSeQpHnoyJQZZFn/kBn+Ht5jZDPQ" crossorigin="anonymous">
+<script type="module" src="https://cdn.jsdelivr.net/npm/bootstrap@6.0.0-alpha.2/dist/js/bootstrap.bundle.min.js" integrity="sha384-+PW0IDVGGwmpaBQvcXY+W0BcpHpITFB3dSfSoGvDdHtLbrLpSbpGcvtQRM/BJpz+" crossorigin="anonymous"></script>
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.2/font/bootstrap-icons.min">
-    <!-- Chú thích -->
 </head>
 
 <body>
     <header>
-        <div class=" nav-overflow" data-bs-toggle="nav-overflow">
-    <ul class="nav nav-tabs">
-        <li class="nav-item">
-            <a class="nav-link" href="../index.html">Trang chủ</a>
-        </li>
-        <li class="nav-item">
-            <a class="nav-link active" aria-current="page" href="./list-tours.html">Danh sách tour</a>
-        </li>
-        <li class="nav-item">
-            <a class="nav-link" href="./vote.html">Đánh giá</a>
-        </li>
-        <li class="nav-item">
-            <a class="nav-link" href="./webpages/sign-up.html">Đăng ký</a>
-        </li>
-    </ul>
-    </div>
+        <div class=" nav-overflow" data-bs-toggle="nav-overflow" style="background-color: rgb(206, 159, 103);">
+            <ul class="nav nav-tabs">
+                <li class="nav-item">
+                    <a class="nav-link" href="../index.html">Trang chủ</a>
+                </li>
+                <li class="nav-item">
+                    <a class="nav-link active" aria-current="page" href="./list-tours.html">Danh sách tour</a>
+                </li>
+                <li class="nav-item">
+                    <a class="nav-link" href="./vote.html">Đánh giá</a>
+                </li>
+                <li class="nav-item">
+                    <a class="nav-link" href="./sign-up.html">Đăng ký</a>
+                </li>
+            </ul>
+        </div>
     </header>
 
 
 
     <main>
         <h1> Những gói tour phổ biến nhất</h1>
-        <section class="card" style="max-width: 320px">
-            <img src="../images/PhuQuoctour.jpg" class="card-img-top" alt="...">
-            <div class="card-body">
-                <h4 class="card-title">Phú Quốc 3n2đ</h4>
-                <p class="card-text">Nhiều địa điểm giải trí cùng với cùng với khách sạn 5 sao sang trọng, thoải mái. 
-                    Đây là một tour đáng trải nghiệm cho một kì nghỉ mát ở bãi biển xanh mướt. 
-                </p>
-                <a href="#" class="btn-solid theme-primary">Go somewhere</a>
-            </div>
-        </section>
-        
-        <section class="card" style="max-width: 320px">
-            <img src="../images/PhuQuoctour.jpg" class="card-img-top" alt="...">
-            <div class="card-body">
-                <h4 class="card-title">Phú Quốc 3n2đ</h4>
-                <p class="card-text">Nhiều địa điểm giải trí cùng với cùng với khách sạn 5 sao sang trọng, thoải mái. 
-                    Đây là một tour đáng trải nghiệm cho một kì nghỉ mát ở bãi biển xanh mướt. 
-                </p>
-                <a href="#" class="btn-solid theme-primary">Go somewhere</a>
-            </div>
-        </section>
+        <div class="tour-grid">
+            <section class="card" style="max-width: 320px">
+                <img src="../images/PhuQuoctour.jpg" class="card-img-top" alt="..." style="height: 200px; object-fit: cover;">
+                <div class="card-body">
+                    <h4 class="card-title">Phú Quốc 3n2đ</h4>
+                    <p class="card-text">Nhiều địa điểm giải trí cùng với cùng với khách sạn 5 sao sang trọng, thoải mái.
+                        Đây là một tour đáng trải nghiệm cho một kì nghỉ mát ở bãi biển xanh mướt.
+                    </p>
+                    <button type="button" class="btn-solid theme-primary add-to-cart"
+                        data-name="Phú Quốc 3n2đ" data-price="5000000"
+                        data-image="images/PhuQuoctour.jpg">Thêm vào giỏ hàng</button>
+                </div>
+            </section>
+
+            <section class="card" style="max-width: 320px">
+                <img src="../images/vinhhalong(2).jpg" class="card-img-top" alt="..." style="height: 200px; object-fit: cover;">
+                <div class="card-body">
+                    <h4 class="card-title">Vịnh Hạ Long 3n2đ</h4>
+                    <p class="card-text">Khám phá vẻ đẹp thiên nhiên hùng vĩ của Vịnh Hạ Long với các hoạt động như du thuyền, thăm hang động và trải nghiệm văn hóa địa phương.
+                    </p>
+                    <button type="button" class="btn-solid theme-primary add-to-cart"
+                        data-name="Vịnh Hạ Long 3n2đ" data-price="4500000"
+                        data-image="images/vinhhalong(2).jpg">Thêm vào giỏ hàng</button>
+                </div>
+            </section>
+
+            <section class="card" style="max-width: 320px">
+                <img src="../images/hoian(2).jpg" class="card-img-top" alt="..." style="height: 200px; object-fit: cover;">
+                <div class="card-body">
+                    <h4 class="card-title">Hội An 3n2đ</h4>
+                    <p class="card-text">Chiêm ngưỡng vẻ đẹp văn hóa và kiến trúc độc đáo của Hội An với các hoạt động như tham quan di tích, trải nghiệm ẩm thực địa phương.
+                    </p>
+                    <button type="button" class="btn-solid theme-primary add-to-cart"
+                        data-name="Hội An 3n2đ" data-price="4200000"
+                        data-image="images/hoian(2).jpg">Thêm vào giỏ hàng</button>
+                </div>
+            </section>
+
+            <section class="card" style="max-width: 320px">
+                <img src="../images/Circuslandphanthiet.webp" class="card-img-top" alt="..." style="height: 200px; object-fit: cover;">
+                <div class="card-body">
+                    <h4 class="card-title">Phan Thiết 3n2đ</h4>
+                    <p class="card-text">Tham quan các bãi biển tuyệt đẹp và trải nghiệm các hoạt động giải trí tại Phan Thiết, bao gồm lướt sóng, tham quan đồi cát và thưởng thức hải sản tươi ngon.
+                    </p>
+                    <button type="button" class="btn-solid theme-primary add-to-cart"
+                        data-name="Phan Thiết 3n2đ" data-price="4000000"
+                        data-image="images/Circuslandphanthiet.webp">Thêm vào giỏ hàng</button>
+                </div>
+            </section>
+        </div>
     </main>
-    </body>
+    <script src="../js/sign-up.js"></script>
+</body>
 
 </html>
